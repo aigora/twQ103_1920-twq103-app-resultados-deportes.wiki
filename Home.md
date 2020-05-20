@@ -1,0 +1,11 @@
+El principal objetivo del trabajo es proporcionar datos al usuario sobre resultados de diferentes deportes, así como también estadísticas.
+
+El contenido principal se basa en un menú al que solo podrás acceder con su usuario y contraseña. Una vez haya accedido se la mostrará un menú principal para elegir entre los dos deportes que hemos introducido, que serán fútbol y baloncesto, y la opción de cerrar el programa. Todo el menú principal y sus ramificaciones están basados en switch case, para facilitar la navegación dentro del programa y sea más visual.
+
+Una vez haya escogido el deporte, contará con un nuevo menú en el que tendrá las opciones para elegir entre las más importantes competiciones de dicho deporte. Tendrá que volver a elegir para continuar con el programa. Cuando haya elegido ya la competición volverá a tener otro menú de opciones, que ahora será de los datos y estadísticas más importantes de esa competición.
+
+Para asignar todos los datos y estadísticas de cada deporte, hemos hecho uso de ficheros, ya que tanta información dentro del main lo hubiera saturado, y es la forma más fácil de acceder a todos los datos, como para modificarlos. Cada fichero está nombrado con el nombre de su liga o competición para que fuera más fácil organizarlos, ya que cuenta con más de 30 ficheros. 
+Hemos hecho uso de funciones para tener un main más organizado y estas funciones se usarán para llamar a todos estos menús mencionados anteriormente. Serán de tipo void, ya que lo que devolverá sera una serie de printf.
+Ejemplo de función dentro del trabajo:
+
+

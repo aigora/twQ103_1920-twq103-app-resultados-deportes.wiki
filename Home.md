@@ -1,6 +1,6 @@
 El principal objetivo del trabajo es proporcionar datos al usuario sobre resultados de diferentes deportes, así como también estadísticas.
 
-El contenido principal se basa en un menú al que solo podrás acceder con su usuario y contraseña. Una vez haya accedido se la mostrará un menú principal para elegir entre los dos deportes que hemos introducido, que serán fútbol y baloncesto, y la opción de cerrar el programa. Todo el menú principal y sus ramificaciones están basados en switch case, para facilitar la navegación dentro del programa y sea más visual.
+El contenido principal se basa en un menú al que solo podrás acceder con su usuario y contraseña. Una vez haya accedido se la mostrará un menú principal para elegir entre los dos deportes que hemos introducido, que serán fútbol y baloncesto, y la opción de cerrar el programa. Todo el menú principal y sus ramificaciones están basados en switch case, para facilitar la navegación dentro del programa y sea más visual y un do while para que el programa no se cierre si el usuario no quiere y para pedir al usuario de nuevo el numero si este no está entre los seleccionables.
 
 Una vez haya escogido el deporte, contará con un nuevo menú en el que tendrá las opciones para elegir entre las más importantes competiciones de dicho deporte. Tendrá que volver a elegir para continuar con el programa. Cuando haya elegido ya la competición volverá a tener otro menú de opciones, que ahora será de los datos y estadísticas más importantes de esa competición.
 

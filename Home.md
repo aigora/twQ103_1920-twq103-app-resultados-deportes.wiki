@@ -13,6 +13,9 @@ Ejemplo de apertura de fichero:
 Los ficheros se abrirán pero el usuario no podrá modificarlos, ya que muestran datos objetivos. 
 También se usan ficheros para el inicio sesión o para registrarte con un fichero llamado usuarios.txt. Al contrario de los demás ficheros utilizados en este si se podrá escribir en él para poder registrar un usuario y contraseña nuevo. Por otro lado este fichero también será leído para comprobar el usuario y la contraseña de alguien cuando inicie sesión. Si los datos introducidos no coinciden se vuelven a pedir hasta que sean correctos.
 
+En este caso el fichero para poder añadir usuarios se abriría así:
+
+`pf=fopen("usuarios.txt","a");`
 
 Hemos hecho uso de funciones para tener un main más organizado y estas funciones se usarán para llamar a todos estos menús mencionados anteriormente. Serán de tipo void, ya que lo que devolverá sera una serie de printf, exceptuando la función donde se ubica el código del inicio de sesión donde no solo se devuelven printf sino que el usuario también interactúa en él.
 Ejemplo de función dentro del trabajo:

@@ -29,4 +29,4 @@ void menuSerieA(){
 	printf(" 4. Siguiente jornada\n \n");
 }
 ```
-La función anterior será usada para cada menú que incluye el trabajo, y será llamada en su correspondiente lugar, para que el código principal pudiera estar más organizado. Y para que el quede más estético hicimos un banner que también está dentro de una función a la cual se llama para que se vea siempre en el programa. 
+La función anterior será usada para cada menú que incluye el trabajo, y será llamada en su correspondiente lugar, para que el código principal pudiera estar más organizado. Y para que el programa quede más estético hicimos un banner que también está dentro de una función a la cual se llama para que se vea siempre en el programa. 

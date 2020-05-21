@@ -11,7 +11,7 @@ También se usan ficheros para el inicio sesión o para registrarte con un fiche
 
 
 Hemos hecho uso de funciones para tener un main más organizado y estas funciones se usarán para llamar a todos estos menús mencionados anteriormente. Serán de tipo void, ya que lo que devolverá sera una serie de printf, exceptuando la función donde se ubica el código del inicio de sesión donde no solo se devuelven printf sino que el usuario también interactúa en él.
-Ejemplo de funcón dentro del trabajo:
+Ejemplo de función dentro del trabajo:
 ```
 void menuSerieA(){
 	printf("\nSERIE A\n \n");

@@ -5,6 +5,7 @@ El contenido principal se basa en un menú al que solo podrás acceder con su us
 Una vez haya escogido el deporte, contará con un nuevo menú en el que tendrá las opciones para elegir entre las más importantes competiciones de dicho deporte. Tendrá que volver a elegir para continuar con el programa. Cuando haya elegido ya la competición volverá a tener otro menú de opciones, que ahora será de los datos y estadísticas más importantes de esa competición.
 
 Para asignar todos los datos y estadísticas de cada deporte, hemos hecho uso de ficheros, ya que tanta información dentro del main lo hubiera saturado, y es la forma más fácil de acceder a todos los datos, como para modificarlos. Cada fichero está nombrado con el nombre de su liga o competición para que fuera más fácil organizarlos, ya que cuenta con más de 30 ficheros.
+
 Ejemplo de apertura de fichero:
 
 `pf=fopen("serieaasistencias.txt","r");`
